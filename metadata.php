@@ -164,4 +164,9 @@ $newsMetadata = [
 		'time' => 1792682067,
 		'cover' => true
 	],
+	37 => [
+		'title' => "Principia 2026.12.18",
+		'time' => 1797619888,
+		'cover' => true
+	],
 ];
