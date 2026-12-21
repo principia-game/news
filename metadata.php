@@ -169,4 +169,9 @@ $newsMetadata = [
 		'time' => 1797619888,
 		'cover' => true
 	],
+	38 => [
+		'title' => "New contest: Merry Christmas",
+		'time' => 1797854297,
+		'redirect' => '/contest/7'
+	]
 ];
